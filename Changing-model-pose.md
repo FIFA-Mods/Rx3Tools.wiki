@@ -5,16 +5,16 @@ For the tutorial, we will take GK gloves model from FC 26 and will convert this 
 1. Load FC 26 gloves model into Blender. Without any edits, export it to `gkglove_26to16_from.fbx` into `<Rx3Tools folder>/data/poses` folder.
 
 2. Load FIFA 16 gloves model into Blender. You can see there are differences in model poses.
-<img width="1190" height="693" alt="1" src="https://github.com/user-attachments/assets/ae61ff9e-6c4b-4876-8ba1-38d5d3dbb2e2" />
+<img alt="1" src="https://github.com/user-attachments/assets/ae61ff9e-6c4b-4876-8ba1-38d5d3dbb2e2" />
 
 2. We will edit FC 26 pose to match FIFA 16 pose. In order to do this, select FC 26 skeleton and switch to Pose Mode. Move and rotate influental bones (LeftForeArm, LeftHand, and other) to match FIFA 16 pose.
-<img width="1085" height="766" alt="2" src="https://github.com/user-attachments/assets/31f7e7ab-a83b-4854-be41-cdede065130b" />
+<img alt="2" src="https://github.com/user-attachments/assets/31f7e7ab-a83b-4854-be41-cdede065130b" />
 
 3. When done, apply the pose (still in Pose Mode, go to `Pose` -> `Apply` -> `Apply Pose as Rest Pose`)
-<img width="905" height="233" alt="image" src="https://github.com/user-attachments/assets/48bd02d5-2e6b-4dde-a5a3-3ca9f3a480e1" />
+<img alt="image" src="https://github.com/user-attachments/assets/48bd02d5-2e6b-4dde-a5a3-3ca9f3a480e1" />
 
 4. Delete FIFA 16 model - and export the edited FC 26 model to `gkglove_26to16_to.fbx` into `<Rx3Tools folder>/data/poses` folder.
-<img width="313" height="189" alt="3" src="https://github.com/user-attachments/assets/ab4defa3-33e6-4c25-a580-270f3132b4a1" />
+<img alt="3" src="https://github.com/user-attachments/assets/ab4defa3-33e6-4c25-a580-270f3132b4a1" />
 
 5. In Rx3Tools, open "More Options" window - you will see a new item `gkglove_26to16` in the "Pose Change" combobox.
-<img width="875" height="563" alt="4" src="https://github.com/user-attachments/assets/43e43ac6-33ed-489f-a351-b70dc71d4ac7" />
+<img alt="4" src="https://github.com/user-attachments/assets/43e43ac6-33ed-489f-a351-b70dc71d4ac7" />
