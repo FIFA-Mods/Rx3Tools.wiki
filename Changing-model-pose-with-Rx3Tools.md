@@ -1,6 +1,6 @@
-When converting models from one game to another, you may encounter a situation where they have different poses. In order to resolve this problem, Rx3Tools offer a helper function called "Change Pose".
+When converting models from one game to another, you may encounter a situation where they have different poses. In order to resolve this problem, Rx3Tools offer a helper function called "Pose Change".
 
-For the tutorial, we will take GK gloves model from FC 26 and will convert this model to FIFA 16, using "Change Pose" helper function.
+For the tutorial, we will take GK gloves model from FC 26 and will convert this model to FIFA 16, using "Pose Change" helper function.
 
 1. Load FC 26 gloves model into Blender. Without any edits, export it to `gkglove_26to16_from.fbx` into `<Rx3Tools folder>/data/poses` folder.
 
@@ -16,5 +16,5 @@ For the tutorial, we will take GK gloves model from FC 26 and will convert this 
 4. Delete FIFA 16 model - and export the edited FC 26 model to `gkglove_26to16_to.fbx` into `<Rx3Tools folder>/data/poses` folder.
 <img width="313" height="189" alt="3" src="https://github.com/user-attachments/assets/ab4defa3-33e6-4c25-a580-270f3132b4a1" />
 
-5. In Rx3Tools, open "More Options" window - you will see a new item `gkglove_26to16` in the "Change Pose" combobox.
+5. In Rx3Tools, open "More Options" window - you will see a new item `gkglove_26to16` in the "Pose Change" combobox.
 <img width="875" height="563" alt="4" src="https://github.com/user-attachments/assets/43e43ac6-33ed-489f-a351-b70dc71d4ac7" />
