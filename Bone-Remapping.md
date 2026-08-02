@@ -1,0 +1,1 @@
+Bone Remapping feature in Rx3Tools allows you to remap mesh bones from one skeleton to another.
