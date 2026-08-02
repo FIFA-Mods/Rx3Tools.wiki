@@ -19,6 +19,8 @@ For the tutorial, we will take GK gloves model from FC 26 and will convert this 
 5. In Rx3Tools, open "More Options" window - you will see a new item `gkglove_26to16` in the "Pose Change" combobox.
 <img alt="4" src="https://github.com/user-attachments/assets/43e43ac6-33ed-489f-a351-b70dc71d4ac7" />
 
-**Note:** At this state, the source model still uses FC 26 skeleton. In order to get proper FIFA 16 skeleton and bones on the FC 26 model, we can use the [Bone Remapping](https://github.com/FIFA-Mods/Rx3Tools/wiki/Bone-Remapping) feature.
+**Note:** At this state, it's expected that the source model still uses FC 26 skeleton. In order to get proper FIFA 16 skeleton and bones on the FC 26 model, we can use the [Bone Remapping](https://github.com/FIFA-Mods/Rx3Tools/wiki/Bone-Remapping) feature.
+
+6. Using our created pose, we can convert any FC 26 glove model to FIFA 16.
 
 <img alt="image" src="https://github.com/user-attachments/assets/3ee5f36f-9278-4b54-8e86-76294c8a8d79" />
