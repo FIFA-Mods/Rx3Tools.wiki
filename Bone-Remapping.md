@@ -15,3 +15,7 @@ Run this script on FC 26 glove model and FIFA 16 glove model. Paste each list di
 <img width="356" height="660" alt="image" src="https://github.com/user-attachments/assets/a3a175fd-93de-4a76-b6a9-61982575bb8f" />.
 
 Now our task is to map each FC 26 bone to respective FIFA 16 bone.
+<img width="526" height="655" alt="image" src="https://github.com/user-attachments/assets/97b88c95-36ee-42f5-bbfd-3195dca29018" />
+
+**Tip:** use Weight Paint mode in Blender to find out how each bone affects the mesh in each model.
+<img width="1253" height="779" alt="image" src="https://github.com/user-attachments/assets/960820fc-083b-404b-9a0a-bc4ceb1c589b" />
