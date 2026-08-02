@@ -14,8 +14,13 @@ Run this script on FC 26 glove model and FIFA 16 glove model. Paste each list di
 <img alt="image" src="https://github.com/user-attachments/assets/f454c1aa-c932-4e27-8b9a-88e3550738d9" />
 <img alt="image" src="https://github.com/user-attachments/assets/a3a175fd-93de-4a76-b6a9-61982575bb8f" />.
 
-Now our task is to map each FC 26 bone to respective FIFA 16 bone.
+2. Next task is to map each FC 26 bone to respective FIFA 16 bone.
 <img alt="image" src="https://github.com/user-attachments/assets/97b88c95-36ee-42f5-bbfd-3195dca29018" />
 
 **Tip:** use Weight Paint mode in Blender to find out how each bone affects the mesh in each model.
 <img alt="image" src="https://github.com/user-attachments/assets/960820fc-083b-404b-9a0a-bc4ceb1c589b" />
+
+When mapping is done, save the table as `Unicode Text (.txt)` into `gkglove_26to16.txt` in `<Rx3Tools folder>/data/bone_remap` folder.
+
+3. In Rx3Tools, open "More Options" window and select your file in "Bone Remapping" combobox.
+<img alt="image" src="https://github.com/user-attachments/assets/94a05749-9de0-4d37-a6d3-8a753b38eaac" />
