@@ -7,7 +7,10 @@ In this tutorial we will create a conversion table for FC 26 gloves. The target 
 1. First we need to get a list of bones which affect the glove model, in both games. In order to do this, we will use a Blender script which copies vertex groups of selected object into clipboard:
 ```py
 import bpy
-vg_names = "\n".join([vg.name for vg in bpy.context.active_object.vertex_groups])
-bpy.context.window_manager.clipboard = vg_names
+vg_names = sorted([vg.name for vg in bpy.context.active_object.vertex_groups])
+bpy.context.window_manager.clipboard = "\n".join(vg_names)
 ```
 Run this script on FC 26 glove model and FIFA 16 glove model. Paste each list directly into MS Excel.
+<img width="338" height="666" alt="image" src="https://github.com/user-attachments/assets/f454c1aa-c932-4e27-8b9a-88e3550738d9" />
+<img width="356" height="660" alt="image" src="https://github.com/user-attachments/assets/a3a175fd-93de-4a76-b6a9-61982575bb8f" />
+Now our task is to map each FC 26 bone to respective FIFA 16 bone.
