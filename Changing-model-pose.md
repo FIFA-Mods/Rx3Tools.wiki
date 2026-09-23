@@ -1,4 +1,4 @@
-When converting models from one game to another, you may encounter a situation where they have different poses. In order to resolve this problem, Rx3Tools offer a helper function called "Pose Change".
+When converting models from one game to another, you may encounter a situation where they have different poses. In order to resolve this problem, Rx3Tools offers a helper function called "Pose Change".
 
 For the tutorial, we will take GK gloves model from FC 26 and will convert this model to FIFA 16, using "Pose Change" helper function.
 
